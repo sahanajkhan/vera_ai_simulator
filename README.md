@@ -1,6 +1,6 @@
 # Vera 2.0: Deterministic Context Orchestration
 
-## Public Demo URL: [https://veera-ai.onrender.com](https://veera-ai.onrender.com)
+## Public Demo URL: https://vera-ai-simulator.onrender.com/
 
 This is the live, single-worker production endpoint for the magicpin AI Challenge submission. The root URL serves the Vera System Architect Dashboard, while the `/v1/*` routes expose the judge-facing API contract.
 
